@@ -30,3 +30,7 @@ alias config='/usr/bin/git --git-dir=$HOME/.cfg/ --work-tree=$HOME'
 config config --local status.showUntrackedFiles no
 echo "alias config='/usr/bin/git --git-dir=$HOME/.cfg/ --work-tree=$HOME'" >> $HOME/.bashrc
 ```
+# References
+
+* [What is a Bare Repository?](https://www.saintsjd.com/2011/01/what-is-a-bare-git-repository/)
+* [Git Hooks](https://www.atlassian.com/git/tutorials/git-hooks)
